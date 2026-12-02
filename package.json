@@ -2,7 +2,7 @@
   "name": "elephant-numbers-step4",
   "private": true,
   "version": "0.1.0",
-  "description": "코끼리와 숫자친구들 (4단계) — 만 6~7세 숫자 놀이 웹앱",
+  "description": "코코와 숫자 친구들 (4단계) — 만 6~7세 숫자 놀이 웹앱",
   "type": "module",
   "scripts": {
     "predev": "node scripts/voice-manifest.mjs",
